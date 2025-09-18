@@ -1,0 +1,6 @@
+print("Azimhojayev Qosimhoja")
+print(124+123)
+print("ez # ez @ ez ! ez ^ ez &")
+print("hello world", end="\n")
+print("hello world")
+print("ezbot", "ezbot", "ezbot", sep="-")
